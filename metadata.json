@@ -1,0 +1,6 @@
+{
+  "name": "Wanher Farms Livestock Weight Estimator",
+  "description": "A professional tool for Wanher Farms to estimate livestock weight using body measurements (Heart Girth and Length) without the need for a scale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
